@@ -1,0 +1,6 @@
+{
+  "name": "LaporLah",
+  "description": "Snap it. Pin it. Send it. Report Penang public infrastructure problems to the right authority with AI-powered photo analysis and formal bilingual complaint drafts.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
